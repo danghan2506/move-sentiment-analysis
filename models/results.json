@@ -1,0 +1,82 @@
+[
+  {
+    "Mô hình":"Hồi quy logistic",
+    "Đặc trưng":"TF-IDF",
+    "Tham số tốt nhất":"{'clf__C': 10}",
+    "Độ chính xác (CV)":0.9049791842,
+    "Độ chính xác (kiểm tra)":0.9109609761,
+    "Precision":0.9110832366,
+    "Recall":0.9109300149,
+    "F1":0.910948792,
+    "Ma trận nhầm lẫn":[
+      [
+        4459,
+        481
+      ],
+      [
+        402,
+        4575
+      ]
+    ]
+  },
+  {
+    "Mô hình":"Hồi quy logistic",
+    "Đặc trưng":"BoW",
+    "Tham số tốt nhất":"{'clf__C': 0.1}",
+    "Độ chính xác (CV)":0.8967099202,
+    "Độ chính xác (kiểm tra)":0.9027931834,
+    "Precision":0.9028832462,
+    "Recall":0.902766247,
+    "F1":0.902782285,
+    "Ma trận nhầm lẫn":[
+      [
+        4424,
+        516
+      ],
+      [
+        448,
+        4529
+      ]
+    ]
+  },
+  {
+    "Mô hình":"Naive Bayes",
+    "Đặc trưng":"TF-IDF",
+    "Tham số tốt nhất":"{'clf__alpha': 0.1}",
+    "Độ chính xác (CV)":0.8826673356,
+    "Độ chính xác (kiểm tra)":0.890289402,
+    "Precision":0.8903853981,
+    "Recall":0.8902607867,
+    "F1":0.8902761466,
+    "Ma trận nhầm lẫn":[
+      [
+        4360,
+        580
+      ],
+      [
+        508,
+        4469
+      ]
+    ]
+  },
+  {
+    "Mô hình":"Naive Bayes",
+    "Đặc trưng":"BoW",
+    "Tham số tốt nhất":"{'clf__alpha': 0.1}",
+    "Độ chính xác (CV)":0.8740703237,
+    "Độ chính xác (kiểm tra)":0.8803065443,
+    "Precision":0.8803043662,
+    "Recall":0.8803082642,
+    "F1":0.8803055901,
+    "Ma trận nhầm lẫn":[
+      [
+        4351,
+        589
+      ],
+      [
+        598,
+        4379
+      ]
+    ]
+  }
+]
